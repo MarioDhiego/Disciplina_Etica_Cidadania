@@ -1,0 +1,30 @@
+```{=html}
+<style>
+body{text-align: justify}
+</style>
+```
+
+
+:::: progress
+::: {.progress-bar style="width: 100%;"}
+:::
+::::
+
+
+# **Prefácio** {.unnumbered}
+
+A presente obra, dedicada ao estudo da Ética e Cidadania no Trânsito, nasce da urgente necessidade de reinterpretar a formação dos profissionais que atuam na linha de frente da mobilidade urbana no Brasil. Em um cenário onde a violência viária ainda ceifa milhares de vidas anualmente, compreendemos que o domínio técnico do Código de Trânsito Brasileiro (CTB) e das resoluções do CONTRAN, embora indispensável, tornou-se insuficiente para enfrentar a complexidade das relações humanas nas vias públicas.
+
+Este material foi estruturado sob a premissa de que o Agente da Autoridade de Trânsito não é um mero aplicador de sanções, mas um garantidor de direitos fundamentais. A fiscalização, despida de ética, torna-se arbítrio; a engenharia, sem cidadania, torna-se excludente. Portanto, o conteúdo aqui exposto busca preencher a lacuna entre a frieza da norma escrita e a realidade pulsante e, por vezes, conflituosa das ruas.
+
+Ao longo destas páginas, o leitor será convocado a refletir sobre o trânsito não como uma equação de deslocamento físico, mas como o mais fiel termômetro da civilidade de um povo. A proposta pedagógica desta apostila visa transcender a memorização de conceitos para concursos, objetivando a construção de uma consciência profissional sólida. Busca-se forjar um servidor público capaz de discernir que, por trás de cada infração, existe uma falha de conduta moral que precisa ser corrigida, não apenas punida.
+
+Entregamos este trabalho com a convicção de que a segurança viária efetiva só é alcançada quando a técnica se subordina à ética. Esperamos que este estudo sirva não apenas como ferramenta de aprovação e capacitação técnica, mas como uma bússola moral para aqueles que, no exercício de suas funções, terão a nobre e árdua missão de preservar a vida e promover a paz no espaço público.
+
+Bons estudos.
+
+
+:::: progress
+::: {.progress-bar style="width: 100%;"}
+:::
+::::
